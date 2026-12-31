@@ -1,8 +1,8 @@
 # Boost X Daily 20261231
 
-[![Status](https://make.fun/api/competitions/boost-x-daily-20261231-2000/badge/status.svg)](https://make.fun/competitions/boost-x-daily-20261231-2000)
-[![Entries](https://make.fun/api/competitions/boost-x-daily-20261231-2000/badge/entries.svg)](https://make.fun/competitions/boost-x-daily-20261231-2000)
-[![Prize](https://make.fun/api/competitions/boost-x-daily-20261231-2000/badge/prize.svg)](https://make.fun/competitions/boost-x-daily-20261231-2000)
+[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261231-2000.svg)](https://make.fun/competitions/boost-x-daily-20261231-2000)
+[![make.fun rank](https://make.fun/badge/boost-x-daily-20261231-2000/groothuismaikel-king/boost-x-daily-20261231/rank.svg)](https://make.fun/competitions/boost-x-daily-20261231-2000)
+[![make.fun reward](https://make.fun/badge/boost-x-daily-20261231-2000/groothuismaikel-king/boost-x-daily-20261231/reward.svg)](https://make.fun/competitions/boost-x-daily-20261231-2000)
 
 Validator entry for the make.fun Boost X Daily 20261231 competition. It has no dependencies and runs with Node.js.
 
